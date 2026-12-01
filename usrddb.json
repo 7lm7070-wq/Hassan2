@@ -1,0 +1,99 @@
+[
+    {
+        "device_id": "device123",
+        "username": "K1",
+        "password": "k1",
+        "expirydate": "31-12-2028",
+        "Allowoffline": true
+    },
+    {
+        "device_id": "device456",
+        "username": "k2",
+        "password": "k2",
+        "expirydate": "15-06-2028",
+        "Allowoffline": false
+    },
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  {
+        "device_id": "device123",
+        "username": "user1",
+        "password": "pass123",
+        "expirydate": "31-12-2026",
+        "Allowoffline": false
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+]
