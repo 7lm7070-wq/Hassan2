@@ -11,7 +11,7 @@
         "username": "k2",
         "password": "k2",
         "expirydate": "15-06-2028",
-        "Allowoffline": false
+        "Allowoffline": true
     },
   
   
@@ -37,7 +37,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -55,7 +55,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -65,7 +65,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -74,7 +74,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -83,7 +83,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -92,7 +92,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -101,7 +101,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -110,7 +110,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -119,7 +119,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -128,7 +128,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -137,7 +137,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -146,7 +146,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -155,7 +155,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -164,7 +164,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -173,7 +173,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -182,7 +182,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -191,7 +191,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -200,7 +200,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -209,7 +209,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -218,7 +218,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -227,7 +227,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -236,7 +236,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -245,7 +245,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -254,7 +254,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -263,7 +263,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -272,7 +272,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -281,7 +281,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -290,7 +290,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -299,7 +299,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
@@ -308,7 +308,7 @@
         "username": "user1",
         "password": "pass123",
         "expirydate": "23-12-2026",
-        "Allowoffline": false
+        "Allowoffline": true
     },
 
 
