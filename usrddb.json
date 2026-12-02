@@ -24,9 +24,9 @@
     },
 
 {
-        "device_id": "02a1dd1d027009e4",
-        "username": "02a1dd1d027009e4",
-        "password": "02a1dd1d027009e4",
+        "device_id": "02a",
+        "username": "02a",
+        "password": "02a",
         "expirydate": "23-12-2029",
         "Allowoffline": true
     },
@@ -54,17 +54,17 @@
         "device_id": "852faef401382ba1",
         "username": "852faef401382ba1",
         "password": "852faef401382ba1",
-        "expirydate": "23-12-2026",
+        "expirydate": "23-12-2025",
         "Allowoffline": true
     },
 
 
 
 {
-        "device_id": "device123",
-        "username": "user1",
-        "password": "pass123",
-        "expirydate": "23-12-2026",
+        "device_id": "02a1dd1d027009e4",
+        "username": "02a1dd1d027009e4",
+        "password": "02a1dd1d027009e4",
+        "expirydate": "23-12-2028",
         "Allowoffline": true
     },
 
