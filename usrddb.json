@@ -51,9 +51,9 @@
 
 
 {
-        "device_id": "device123",
-        "username": "user1",
-        "password": "pass123",
+        "device_id": "852faef401382ba1",
+        "username": "852faef401382ba1",
+        "password": "852faef401382ba1",
         "expirydate": "23-12-2026",
         "Allowoffline": true
     },
