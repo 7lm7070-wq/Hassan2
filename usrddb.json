@@ -245,7 +245,7 @@
         "username": "701dddf5ed8281d4",
         "password": "701dddf5ed8281d4",
         "expirydate": "23-12-2027",
-        "Allowoffline": true
+        "Allowoffline": false
     },
 
 
