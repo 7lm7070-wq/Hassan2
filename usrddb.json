@@ -357,10 +357,10 @@
     },
 
 {
-        "device_id": "device123",
-        "username": "user1",
-        "password": "pass123",
-        "expirydate": "23-12-2026",
+        "device_id": "fc9eb3952ac9d34a",
+        "username": "fc9eb3952ac9d34a",
+        "password": "fc9eb3952ac9d34a",
+        "expirydate": "23-12-2029",
         "Allowoffline": true
     },
 
