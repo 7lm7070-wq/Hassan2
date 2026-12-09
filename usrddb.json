@@ -290,7 +290,7 @@
         "username": "d68fa700042a99f4",
         "password": "d68fa700042a99f4",
         "expirydate": "23-12-2027",
-        "Allowoffline": true
+        "Allowoffline": false
     },
 
 
