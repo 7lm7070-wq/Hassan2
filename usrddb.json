@@ -648,7 +648,7 @@
         "username": "c3ff7dd85d6bedc4",
         "password": "c3ff7dd85d6bedc4",
         "expirydate": "26-12-2028",
-        "Allowoffline": true
+        "Allowoffline": false
     },
 
 
