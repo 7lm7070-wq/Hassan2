@@ -907,7 +907,7 @@
         "username": "3150172b076aad7a",
         "password": "3150172b076aad7a",
         "expirydate": "27-12-2027",
-        "Allowoffline": true
+        "Allowoffline": false
     },
 
 
