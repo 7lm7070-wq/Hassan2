@@ -1065,11 +1065,11 @@
 
 
 {
-        "device_id": "device123",
-        "username": "user1",
-        "password": "pass123",
-        "expirydate": "31-12-2026",
-        "Allowoffline": false
+        "device_id": "f787c937d5ed8e47",
+        "username": "f787c937d5ed8e47",
+        "password": "f787c937d5ed8e47",
+        "expirydate": "31-12-2028",
+        "Allowoffline": true
     },
 
 {
